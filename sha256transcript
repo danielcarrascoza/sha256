@@ -1,0 +1,374 @@
+# Reading C:/intelFPGA/18.1/modelsim_ase/tcl/vsim/pref.tcl
+# Loading project SHA256RUN
+# Compile of sha-256-completed.sv was successful.
+# Compile of tb_simplified_sha256_20w.sv was successful.
+# Compile of tb_simplified_sha256_30w.sv was successful.
+# Compile of tb_simplified_sha256_40w.sv was successful.
+# 4 compiles, 0 failed with no errors.
+vsim -gui work.tb_simplified_sha256
+# vsim -gui work.tb_simplified_sha256 
+# Start time: 20:25:24 on Mar 14,2024
+# Loading sv_std.std
+# Loading work.tb_simplified_sha256
+# Loading work.simplified_sha256
+# WARNING: No extended dataflow license exists
+add wave -position insertpoint sim:/tb_simplified_sha256/simplified_sha256_inst/*
+run -all
+# --------
+# MESSAGE:
+# --------
+# 01234675
+# 02468cea
+# 048d19d4
+# 091a33a8
+# 12346750
+# 2468cea0
+# 48d19d40
+# 91a33a80
+# 23467501
+# 468cea02
+# 8d19d404
+# 1a33a809
+# 34675012
+# 68cea024
+# d19d4048
+# a33a8091
+# 46750123
+# 8cea0246
+# 19d4048d
+# 33a8091a
+# 67501234
+# cea02468
+# 9d4048d1
+# 3a8091a3
+# 75012346
+# ea02468c
+# d4048d19
+# a8091a33
+# 50123467
+# a02468ce
+# 4048d19d
+# 8091a33a
+# 01234675
+# 02468cea
+# 048d19d4
+# 091a33a8
+# 12346750
+# 2468cea0
+# 48d19d40
+# 91a33a80
+# ***************************
+# 
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# num_blocks:   3
+# A = 6a09e667, B = bb67ae85, C = 3c6ef372, D= a54ff53a, E = 510e527f, F= 9b05688c, G = 1f83d9ab, H= 5be0cd19
+# A = fd2bcec2, B = 6a09e667, C = bb67ae85, D= 3c6ef372, E = 99eb2917, F= 510e527f, G = 9b05688c, H= 1f83d9ab
+# A = 90a205b3, B = fd2bcec2, C = 6a09e667, D= bb67ae85, E = 6b7ef944, F= 99eb2917, G = 510e527f, H= 9b05688c
+# A = 2ee8709e, B = 90a205b3, C = fd2bcec2, D= 6a09e667, E = b0818e02, F= 6b7ef944, G = 99eb2917, H= 510e527f
+# A = 62cf7aa3, B = 2ee8709e, C = 90a205b3, D= fd2bcec2, E = 61a60899, F= b0818e02, G = 6b7ef944, H= 99eb2917
+# A = 092ae264, B = 62cf7aa3, C = 2ee8709e, D= 90a205b3, E = b329fb1b, F= 61a60899, G = b0818e02, H= 6b7ef944
+# A = 8a8e0988, B = 092ae264, C = 62cf7aa3, D= 2ee8709e, E = 35623aab, F= b329fb1b, G = 61a60899, H= b0818e02
+# A = a735b810, B = 8a8e0988, C = 092ae264, D= 62cf7aa3, E = 74cdc9d6, F= 35623aab, G = b329fb1b, H= 61a60899
+# A = 2695df52, B = a735b810, C = 8a8e0988, D= 092ae264, E = be8e9cc0, F= 74cdc9d6, G = 35623aab, H= b329fb1b
+# A = 8ce6f68e, B = 2695df52, C = a735b810, D= 8a8e0988, E = cb333402, F= be8e9cc0, G = 74cdc9d6, H= 35623aab
+# A = 937ee80e, B = 8ce6f68e, C = 2695df52, D= a735b810, E = eabf12dd, F= cb333402, G = be8e9cc0, H= 74cdc9d6
+# A = 1ded9ebb, B = 937ee80e, C = 8ce6f68e, D= 2695df52, E = 1f213d04, F= eabf12dd, G = cb333402, H= be8e9cc0
+# A = 3b2c18b1, B = 1ded9ebb, C = 937ee80e, D= 8ce6f68e, E = 3ef994c0, F= 1f213d04, G = eabf12dd, H= cb333402
+# A = 8b43057e, B = 3b2c18b1, C = 1ded9ebb, D= 937ee80e, E = c19d47b1, F= 3ef994c0, G = 1f213d04, H= eabf12dd
+# A = 9361bdfe, B = 8b43057e, C = 3b2c18b1, D= 1ded9ebb, E = 864227e7, F= c19d47b1, G = 3ef994c0, H= 1f213d04
+# A = f28a7ae9, B = 9361bdfe, C = 8b43057e, D= 3b2c18b1, E = a73bed67, F= 864227e7, G = c19d47b1, H= 3ef994c0
+# A = 2f3ed4f8, B = f28a7ae9, C = 9361bdfe, D= 8b43057e, E = 55210288, F= a73bed67, G = 864227e7, H= c19d47b1
+# A = e043867e, B = 2f3ed4f8, C = f28a7ae9, D= 9361bdfe, E = 60fe6290, F= 55210288, G = a73bed67, H= 864227e7
+# A = a0a9e136, B = e043867e, C = 2f3ed4f8, D= f28a7ae9, E = cc02b03a, F= 60fe6290, G = 55210288, H= a73bed67
+# A = ad9fef1c, B = a0a9e136, C = e043867e, D= 2f3ed4f8, E = f9e2fe07, F= cc02b03a, G = 60fe6290, H= 55210288
+# A = 604be119, B = ad9fef1c, C = a0a9e136, D= e043867e, E = c2bfe945, F= f9e2fe07, G = cc02b03a, H= 60fe6290
+# A = a73d063e, B = 604be119, C = ad9fef1c, D= a0a9e136, E = 67970c08, F= c2bfe945, G = f9e2fe07, H= cc02b03a
+# A = 77973c4f, B = a73d063e, C = 604be119, D= ad9fef1c, E = 06feb36e, F= 67970c08, G = c2bfe945, H= f9e2fe07
+# A = 838893c2, B = 77973c4f, C = a73d063e, D= 604be119, E = 669a104b, F= 06feb36e, G = 67970c08, H= c2bfe945
+# A = c7396f61, B = 838893c2, C = 77973c4f, D= a73d063e, E = 632f0772, F= 669a104b, G = 06feb36e, H= 67970c08
+# A = 933a3718, B = c7396f61, C = 838893c2, D= 77973c4f, E = 83601904, F= 632f0772, G = 669a104b, H= 06feb36e
+# A = db73ac92, B = 933a3718, C = c7396f61, D= 838893c2, E = 5afc3b46, F= 83601904, G = 632f0772, H= 669a104b
+# A = 0cdab23a, B = db73ac92, C = 933a3718, D= c7396f61, E = a02f9b18, F= 5afc3b46, G = 83601904, H= 632f0772
+# A = d500af71, B = 0cdab23a, C = db73ac92, D= 933a3718, E = 88914650, F= a02f9b18, G = 5afc3b46, H= 83601904
+# A = d9673775, B = d500af71, C = 0cdab23a, D= db73ac92, E = 82db7bce, F= 88914650, G = a02f9b18, H= 5afc3b46
+# A = 2598c027, B = d9673775, C = d500af71, D= 0cdab23a, E = d29ee3c7, F= 82db7bce, G = 88914650, H= a02f9b18
+# A = 791df4d0, B = 2598c027, C = d9673775, D= d500af71, E = 05987f3c, F= d29ee3c7, G = 82db7bce, H= 88914650
+# A = 416d03c5, B = 791df4d0, C = 2598c027, D= d9673775, E = ce37ca82, F= 05987f3c, G = d29ee3c7, H= 82db7bce
+# A = f11032a0, B = 416d03c5, C = 791df4d0, D= 2598c027, E = 6edb4ab4, F= ce37ca82, G = 05987f3c, H= d29ee3c7
+# A = 682521f2, B = f11032a0, C = 416d03c5, D= 791df4d0, E = 3317a76c, F= 6edb4ab4, G = ce37ca82, H= 05987f3c
+# A = 6d24de63, B = 682521f2, C = f11032a0, D= 416d03c5, E = 83ffee5e, F= 3317a76c, G = 6edb4ab4, H= ce37ca82
+# A = d10d41d7, B = 6d24de63, C = 682521f2, D= f11032a0, E = ee2a3fb0, F= 83ffee5e, G = 3317a76c, H= 6edb4ab4
+# A = 8a95e602, B = d10d41d7, C = 6d24de63, D= 682521f2, E = 42864f54, F= ee2a3fb0, G = 83ffee5e, H= 3317a76c
+# A = 30d999de, B = 8a95e602, C = d10d41d7, D= 6d24de63, E = 0acfce88, F= 42864f54, G = ee2a3fb0, H= 83ffee5e
+# A = ddeb235c, B = 30d999de, C = 8a95e602, D= d10d41d7, E = 95d1a771, F= 0acfce88, G = 42864f54, H= ee2a3fb0
+# A = 3ed0aca9, B = ddeb235c, C = 30d999de, D= 8a95e602, E = f5f2f629, F= 95d1a771, G = 0acfce88, H= 42864f54
+# A = 730f4450, B = 3ed0aca9, C = ddeb235c, D= 30d999de, E = 587c0722, F= f5f2f629, G = 95d1a771, H= 0acfce88
+# A = 7b2b4dd2, B = 730f4450, C = 3ed0aca9, D= ddeb235c, E = 28e8bab6, F= 587c0722, G = f5f2f629, H= 95d1a771
+# A = 6965389f, B = 7b2b4dd2, C = 730f4450, D= 3ed0aca9, E = 6ed6cb69, F= 28e8bab6, G = 587c0722, H= f5f2f629
+# A = 731a06f7, B = 6965389f, C = 7b2b4dd2, D= 730f4450, E = ac7aee23, F= 6ed6cb69, G = 28e8bab6, H= 587c0722
+# A = cd8fcab1, B = 731a06f7, C = 6965389f, D= 7b2b4dd2, E = 420d3d89, F= ac7aee23, G = 6ed6cb69, H= 28e8bab6
+# A = 02de8dce, B = cd8fcab1, C = 731a06f7, D= 6965389f, E = fb337705, F= 420d3d89, G = ac7aee23, H= 6ed6cb69
+# A = 210f9e95, B = 02de8dce, C = cd8fcab1, D= 731a06f7, E = b1e5bab1, F= fb337705, G = 420d3d89, H= ac7aee23
+# A = 06690f1b, B = 210f9e95, C = 02de8dce, D= cd8fcab1, E = f562cc20, F= b1e5bab1, G = fb337705, H= 420d3d89
+# A = 6fc7a225, B = 06690f1b, C = 210f9e95, D= 02de8dce, E = 1d89c0a0, F= f562cc20, G = b1e5bab1, H= fb337705
+# A = 88d2c48a, B = 6fc7a225, C = 06690f1b, D= 210f9e95, E = 100fc138, F= 1d89c0a0, G = f562cc20, H= b1e5bab1
+# A = 6605159f, B = 88d2c48a, C = 6fc7a225, D= 06690f1b, E = aade5092, F= 100fc138, G = 1d89c0a0, H= f562cc20
+# A = 2d9c4b42, B = 6605159f, C = 88d2c48a, D= 6fc7a225, E = 6411ccf7, F= aade5092, G = 100fc138, H= 1d89c0a0
+# A = 926180d7, B = 2d9c4b42, C = 6605159f, D= 88d2c48a, E = 353966ee, F= 6411ccf7, G = aade5092, H= 100fc138
+# A = fa613451, B = 926180d7, C = 2d9c4b42, D= 6605159f, E = f9074994, F= 353966ee, G = 6411ccf7, H= aade5092
+# A = 2097aa9b, B = fa613451, C = 926180d7, D= 2d9c4b42, E = 7374e5f3, F= f9074994, G = 353966ee, H= 6411ccf7
+# A = 583b60da, B = 2097aa9b, C = fa613451, D= 926180d7, E = 111f88b0, F= 7374e5f3, G = f9074994, H= 353966ee
+# A = 6e39e52b, B = 583b60da, C = 2097aa9b, D= fa613451, E = 0b08d49a, F= 111f88b0, G = 7374e5f3, H= f9074994
+# A = d7de9b9a, B = 6e39e52b, C = 583b60da, D= 2097aa9b, E = 54c24a13, F= 0b08d49a, G = 111f88b0, H= 7374e5f3
+# A = 8a9bcc3e, B = d7de9b9a, C = 6e39e52b, D= 583b60da, E = 39a821f2, F= 54c24a13, G = 0b08d49a, H= 111f88b0
+# A = 64303972, B = 8a9bcc3e, C = d7de9b9a, D= 6e39e52b, E = 416d6f17, F= 39a821f2, G = 54c24a13, H= 0b08d49a
+# A = 00fc0b53, B = 64303972, C = 8a9bcc3e, D= d7de9b9a, E = 162070f7, F= 416d6f17, G = 39a821f2, H= 54c24a13
+# A = 9e6ae5fd, B = 00fc0b53, C = 64303972, D= 8a9bcc3e, E = 0b072eee, F= 162070f7, G = 416d6f17, H= 39a821f2
+# A = 819ee12d, B = 9e6ae5fd, C = 00fc0b53, D= 64303972, E = 23e0c7a7, F= 0b072eee, G = 162070f7, H= 416d6f17
+# A = fac7db3e, B = 3d068fb2, C = dad9d96f, D= a64c008d, E = b26e9c91, F= bee63033, G = 2a8b0899, H= 72013e10
+# A = 0c8bf4b4, B = fac7db3e, C = 3d068fb2, D= dad9d96f, E = 3fe53ee9, F= b26e9c91, G = bee63033, H= 2a8b0899
+# A = 2c31b1bc, B = 0c8bf4b4, C = fac7db3e, D= 3d068fb2, E = 41336235, F= 3fe53ee9, G = b26e9c91, H= bee63033
+# A = b8b6cf82, B = 2c31b1bc, C = 0c8bf4b4, D= fac7db3e, E = 890d7026, F= 41336235, G = 3fe53ee9, H= b26e9c91
+# A = 55b569cf, B = b8b6cf82, C = 2c31b1bc, D= 0c8bf4b4, E = 1ac2d2a5, F= 890d7026, G = 41336235, H= 3fe53ee9
+# A = 56c53965, B = 55b569cf, C = b8b6cf82, D= 2c31b1bc, E = d7ea79fd, F= 1ac2d2a5, G = 890d7026, H= 41336235
+# A = a1996a6a, B = 56c53965, C = 55b569cf, D= b8b6cf82, E = ee974534, F= d7ea79fd, G = 1ac2d2a5, H= 890d7026
+# A = c2058b21, B = a1996a6a, C = 56c53965, D= 55b569cf, E = 868bf45d, F= ee974534, G = d7ea79fd, H= 1ac2d2a5
+# A = 92bd028a, B = c2058b21, C = a1996a6a, D= 56c53965, E = e6494b0c, F= 868bf45d, G = ee974534, H= d7ea79fd
+# A = f1c1ffb7, B = 92bd028a, C = c2058b21, D= a1996a6a, E = 80f82ff2, F= e6494b0c, G = 868bf45d, H= ee974534
+# A = 92638290, B = f1c1ffb7, C = 92bd028a, D= c2058b21, E = 5b463332, F= 80f82ff2, G = e6494b0c, H= 868bf45d
+# A = 8043101c, B = 92638290, C = f1c1ffb7, D= 92bd028a, E = f150e6ba, F= 5b463332, G = 80f82ff2, H= e6494b0c
+# A = 07278a24, B = 8043101c, C = 92638290, D= f1c1ffb7, E = 5cec45fc, F= f150e6ba, G = 5b463332, H= 80f82ff2
+# A = 210ad8f5, B = 07278a24, C = 8043101c, D= 92638290, E = c1a80aef, F= 5cec45fc, G = f150e6ba, H= 5b463332
+# A = c9ca18e7, B = 210ad8f5, C = 07278a24, D= 8043101c, E = b6a19854, F= c1a80aef, G = 5cec45fc, H= f150e6ba
+# A = bd1c7526, B = c9ca18e7, C = 210ad8f5, D= 07278a24, E = 1f25950f, F= b6a19854, G = c1a80aef, H= 5cec45fc
+# A = a5ca333c, B = bd1c7526, C = c9ca18e7, D= 210ad8f5, E = 8c40f51b, F= 1f25950f, G = b6a19854, H= c1a80aef
+# A = d7be3278, B = a5ca333c, C = bd1c7526, D= c9ca18e7, E = b2a38a3e, F= 8c40f51b, G = 1f25950f, H= b6a19854
+# A = 93b071e0, B = d7be3278, C = a5ca333c, D= bd1c7526, E = 48fb855a, F= b2a38a3e, G = 8c40f51b, H= 1f25950f
+# A = 66e6092e, B = 93b071e0, C = d7be3278, D= a5ca333c, E = 22194727, F= 48fb855a, G = b2a38a3e, H= 8c40f51b
+# A = ba486990, B = 66e6092e, C = 93b071e0, D= d7be3278, E = 3f6e5e84, F= 22194727, G = 48fb855a, H= b2a38a3e
+# A = fce3901f, B = ba486990, C = 66e6092e, D= 93b071e0, E = de0fce29, F= 3f6e5e84, G = 22194727, H= 48fb855a
+# A = 9c0a8d66, B = fce3901f, C = ba486990, D= 66e6092e, E = 3f517940, F= de0fce29, G = 3f6e5e84, H= 22194727
+# A = 065f54c1, B = 9c0a8d66, C = fce3901f, D= ba486990, E = caf6fb5c, F= 3f517940, G = de0fce29, H= 3f6e5e84
+# A = 8ecb1e49, B = 065f54c1, C = 9c0a8d66, D= fce3901f, E = 11fb0fbf, F= caf6fb5c, G = 3f517940, H= de0fce29
+# A = 3584085a, B = 8ecb1e49, C = 065f54c1, D= 9c0a8d66, E = e694e447, F= 11fb0fbf, G = caf6fb5c, H= 3f517940
+# A = e3edd0f7, B = 3584085a, C = 8ecb1e49, D= 065f54c1, E = 99977b34, F= e694e447, G = 11fb0fbf, H= caf6fb5c
+# A = 5b6401a9, B = e3edd0f7, C = 3584085a, D= 8ecb1e49, E = f1ee8933, F= 99977b34, G = e694e447, H= 11fb0fbf
+# A = 308b10ee, B = 5b6401a9, C = e3edd0f7, D= 3584085a, E = 7fdcb015, F= f1ee8933, G = 99977b34, H= e694e447
+# A = 788cd4f7, B = 308b10ee, C = 5b6401a9, D= e3edd0f7, E = 1312d3c1, F= 7fdcb015, G = f1ee8933, H= 99977b34
+# A = 9f1fe700, B = 788cd4f7, C = 308b10ee, D= 5b6401a9, E = bfb67a4f, F= 1312d3c1, G = 7fdcb015, H= f1ee8933
+# A = f62a211d, B = 9f1fe700, C = 788cd4f7, D= 308b10ee, E = b89f4a9d, F= bfb67a4f, G = 1312d3c1, H= 7fdcb015
+# A = ad023946, B = f62a211d, C = 9f1fe700, D= 788cd4f7, E = 019d1651, F= b89f4a9d, G = bfb67a4f, H= 1312d3c1
+# A = 3ef934b8, B = ad023946, C = f62a211d, D= 9f1fe700, E = 8eeaebb7, F= 019d1651, G = b89f4a9d, H= bfb67a4f
+# A = 01ee8d65, B = 3ef934b8, C = ad023946, D= f62a211d, E = 9436e92d, F= 8eeaebb7, G = 019d1651, H= b89f4a9d
+# A = 00c38389, B = 01ee8d65, C = 3ef934b8, D= ad023946, E = 379d2f18, F= 9436e92d, G = 8eeaebb7, H= 019d1651
+# A = c0d7b5db, B = 00c38389, C = 01ee8d65, D= 3ef934b8, E = 1a77a67b, F= 379d2f18, G = 9436e92d, H= 8eeaebb7
+# A = 770450f0, B = c0d7b5db, C = 00c38389, D= 01ee8d65, E = b4f97b17, F= 1a77a67b, G = 379d2f18, H= 9436e92d
+# A = 28fbfad3, B = 770450f0, C = c0d7b5db, D= 00c38389, E = 5f21889d, F= b4f97b17, G = 1a77a67b, H= 379d2f18
+# A = c61603a4, B = 28fbfad3, C = 770450f0, D= c0d7b5db, E = 72b4a092, F= 5f21889d, G = b4f97b17, H= 1a77a67b
+# A = 37b3829f, B = c61603a4, C = 28fbfad3, D= 770450f0, E = 1dc7c249, F= 72b4a092, G = 5f21889d, H= b4f97b17
+# A = 31508fe3, B = 37b3829f, C = c61603a4, D= 28fbfad3, E = 6a823c57, F= 1dc7c249, G = 72b4a092, H= 5f21889d
+# A = 79e338dc, B = 31508fe3, C = 37b3829f, D= c61603a4, E = 7a5a8a4f, F= 6a823c57, G = 1dc7c249, H= 72b4a092
+# A = 7039faab, B = 79e338dc, C = 31508fe3, D= 37b3829f, E = afe402a7, F= 7a5a8a4f, G = 6a823c57, H= 1dc7c249
+# A = 7cb2ce57, B = 7039faab, C = 79e338dc, D= 31508fe3, E = 54354366, F= afe402a7, G = 7a5a8a4f, H= 6a823c57
+# A = b25a6b84, B = 7cb2ce57, C = 7039faab, D= 79e338dc, E = 0448f497, F= 54354366, G = afe402a7, H= 7a5a8a4f
+# A = 5877d514, B = b25a6b84, C = 7cb2ce57, D= 7039faab, E = 4903086e, F= 0448f497, G = 54354366, H= afe402a7
+# A = 2dfa0670, B = 5877d514, C = b25a6b84, D= 7cb2ce57, E = c3d5ca6d, F= 4903086e, G = 0448f497, H= 54354366
+# A = 3068635a, B = 2dfa0670, C = 5877d514, D= b25a6b84, E = a3babba2, F= c3d5ca6d, G = 4903086e, H= 0448f497
+# A = 10e6c9dd, B = 3068635a, C = 2dfa0670, D= 5877d514, E = 537ffabd, F= a3babba2, G = c3d5ca6d, H= 4903086e
+# A = d20e48cf, B = 10e6c9dd, C = 3068635a, D= 2dfa0670, E = 67a59989, F= 537ffabd, G = a3babba2, H= c3d5ca6d
+# A = 059b3817, B = d20e48cf, C = 10e6c9dd, D= 3068635a, E = 9748b79f, F= 67a59989, G = 537ffabd, H= a3babba2
+# A = 24c72687, B = 059b3817, C = d20e48cf, D= 10e6c9dd, E = d7628238, F= 9748b79f, G = 67a59989, H= 537ffabd
+# A = 178fbd48, B = 24c72687, C = 059b3817, D= d20e48cf, E = 42546b93, F= d7628238, G = 9748b79f, H= 67a59989
+# A = a2ec2200, B = 178fbd48, C = 24c72687, D= 059b3817, E = 9e14bb57, F= 42546b93, G = d7628238, H= 9748b79f
+# A = 5d4ca606, B = a2ec2200, C = 178fbd48, D= 24c72687, E = b3e29ab3, F= 9e14bb57, G = 42546b93, H= d7628238
+# A = 81e9b188, B = 5d4ca606, C = a2ec2200, D= 178fbd48, E = f8ea577e, F= b3e29ab3, G = 9e14bb57, H= 42546b93
+# A = 4aa5ce43, B = 81e9b188, C = 5d4ca606, D= a2ec2200, E = d550a863, F= f8ea577e, G = b3e29ab3, H= 9e14bb57
+# A = b83b49cb, B = 4aa5ce43, C = 81e9b188, D= 5d4ca606, E = d9af9a35, F= d550a863, G = f8ea577e, H= b3e29ab3
+# A = 63937f89, B = b83b49cb, C = 4aa5ce43, D= 81e9b188, E = eac21e7c, F= d9af9a35, G = d550a863, H= f8ea577e
+# A = 93296bff, B = 63937f89, C = b83b49cb, D= 4aa5ce43, E = c10de6c5, F= eac21e7c, G = d9af9a35, H= d550a863
+# A = ed047807, B = 93296bff, C = 63937f89, D= b83b49cb, E = 65d59c87, F= c10de6c5, G = eac21e7c, H= d9af9a35
+# A = c596781d, B = ed047807, C = 93296bff, D= 63937f89, E = 7031dcc3, F= 65d59c87, G = c10de6c5, H= eac21e7c
+# A = 4c805107, B = c596781d, C = ed047807, D= 93296bff, E = 02a392cf, F= 7031dcc3, G = 65d59c87, H= c10de6c5
+# A = c2de2b5c, B = 8986e0b9, C = a070518c, D= 93507894, E = e5cb7336, F= c189c302, G = 9abce55c, H= d7d6da97
+# A = e4077887, B = c2de2b5c, C = 8986e0b9, D= a070518c, E = e384a052, F= e5cb7336, G = c189c302, H= 9abce55c
+# A = 54a9af74, B = e4077887, C = c2de2b5c, D= 8986e0b9, E = 13b6b6d9, F= e384a052, G = e5cb7336, H= c189c302
+# A = 54a1c5b5, B = 54a9af74, C = e4077887, D= c2de2b5c, E = 51645b58, F= 13b6b6d9, G = e384a052, H= e5cb7336
+# A = 98d83591, B = 54a1c5b5, C = 54a9af74, D= e4077887, E = 07807207, F= 51645b58, G = 13b6b6d9, H= e384a052
+# A = dc24c695, B = 98d83591, C = 54a1c5b5, D= 54a9af74, E = c1160ba1, F= 07807207, G = 51645b58, H= 13b6b6d9
+# A = c908e15a, B = dc24c695, C = 98d83591, D= 54a1c5b5, E = 70544346, F= c1160ba1, G = 07807207, H= 51645b58
+# A = 4252a7c0, B = c908e15a, C = dc24c695, D= 98d83591, E = 23da6caf, F= 70544346, G = c1160ba1, H= 07807207
+# A = 14fc360c, B = 4252a7c0, C = c908e15a, D= dc24c695, E = 81c9c961, F= 23da6caf, G = 70544346, H= c1160ba1
+# A = 5fadf0b5, B = 14fc360c, C = 4252a7c0, D= c908e15a, E = b5f275d1, F= 81c9c961, G = 23da6caf, H= 70544346
+# A = c8fb91b9, B = 5fadf0b5, C = 14fc360c, D= 4252a7c0, E = d5846853, F= b5f275d1, G = 81c9c961, H= 23da6caf
+# A = d3a251f2, B = c8fb91b9, C = 5fadf0b5, D= 14fc360c, E = a7410464, F= d5846853, G = b5f275d1, H= 81c9c961
+# A = b8fa2b28, B = d3a251f2, C = c8fb91b9, D= 5fadf0b5, E = 4010cd63, F= a7410464, G = d5846853, H= b5f275d1
+# A = 6015e9f1, B = b8fa2b28, C = d3a251f2, D= c8fb91b9, E = 46f1d8f6, F= 4010cd63, G = a7410464, H= d5846853
+# A = 278f7271, B = 6015e9f1, C = b8fa2b28, D= d3a251f2, E = bfaedae7, F= 46f1d8f6, G = 4010cd63, H= a7410464
+# A = a774b64a, B = 278f7271, C = 6015e9f1, D= b8fa2b28, E = 72d47852, F= bfaedae7, G = 46f1d8f6, H= 4010cd63
+# A = 5272ee2f, B = a774b64a, C = 278f7271, D= 6015e9f1, E = 1b05ea3c, F= 72d47852, G = bfaedae7, H= 46f1d8f6
+# A = 25c5d2ec, B = 5272ee2f, C = a774b64a, D= 278f7271, E = f006311d, F= 1b05ea3c, G = 72d47852, H= bfaedae7
+# A = bdcd474a, B = 25c5d2ec, C = 5272ee2f, D= a774b64a, E = 348bd94b, F= f006311d, G = 1b05ea3c, H= 72d47852
+# A = 0b68a094, B = bdcd474a, C = 25c5d2ec, D= 5272ee2f, E = dcdbfb21, F= 348bd94b, G = f006311d, H= 1b05ea3c
+# A = 440356dd, B = 0b68a094, C = bdcd474a, D= 25c5d2ec, E = c3b05ef3, F= dcdbfb21, G = 348bd94b, H= f006311d
+# A = 918ef962, B = 440356dd, C = 0b68a094, D= bdcd474a, E = bf5a04b5, F= c3b05ef3, G = dcdbfb21, H= 348bd94b
+# A = 002bf57d, B = 918ef962, C = 440356dd, D= 0b68a094, E = 685b938a, F= bf5a04b5, G = c3b05ef3, H= dcdbfb21
+# A = 35b6f9a8, B = 002bf57d, C = 918ef962, D= 440356dd, E = fcdc9cbf, F= 685b938a, G = bf5a04b5, H= c3b05ef3
+# A = dd3816bd, B = 35b6f9a8, C = 002bf57d, D= 918ef962, E = f3c1c127, F= fcdc9cbf, G = 685b938a, H= bf5a04b5
+# A = b047f3c9, B = dd3816bd, C = 35b6f9a8, D= 002bf57d, E = 09a1dc53, F= f3c1c127, G = fcdc9cbf, H= 685b938a
+# A = 71e23d42, B = b047f3c9, C = dd3816bd, D= 35b6f9a8, E = cf43e70a, F= 09a1dc53, G = f3c1c127, H= fcdc9cbf
+# A = 780622c3, B = 71e23d42, C = b047f3c9, D= dd3816bd, E = bdbcdb1c, F= cf43e70a, G = 09a1dc53, H= f3c1c127
+# A = 0753e617, B = 780622c3, C = 71e23d42, D= b047f3c9, E = a3b483b0, F= bdbcdb1c, G = cf43e70a, H= 09a1dc53
+# A = be152580, B = 0753e617, C = 780622c3, D= 71e23d42, E = 3e2653ff, F= a3b483b0, G = bdbcdb1c, H= cf43e70a
+# A = 233b2be9, B = be152580, C = 0753e617, D= 780622c3, E = ffef8777, F= 3e2653ff, G = a3b483b0, H= bdbcdb1c
+# A = 990f9434, B = 233b2be9, C = be152580, D= 0753e617, E = eeda17c7, F= ffef8777, G = 3e2653ff, H= a3b483b0
+# A = 9ba2b278, B = 990f9434, C = 233b2be9, D= be152580, E = 2e1f73da, F= eeda17c7, G = ffef8777, H= 3e2653ff
+# A = b6d2234b, B = 9ba2b278, C = 990f9434, D= 233b2be9, E = 99d6026e, F= 2e1f73da, G = eeda17c7, H= ffef8777
+# A = f7b62afc, B = b6d2234b, C = 9ba2b278, D= 990f9434, E = c00a93d5, F= 99d6026e, G = 2e1f73da, H= eeda17c7
+# A = 68cc5e3a, B = f7b62afc, C = b6d2234b, D= 9ba2b278, E = 97880b26, F= c00a93d5, G = 99d6026e, H= 2e1f73da
+# A = c27e6ad1, B = 68cc5e3a, C = f7b62afc, D= b6d2234b, E = 0cb23a80, F= 97880b26, G = c00a93d5, H= 99d6026e
+# A = 52e2b4b6, B = c27e6ad1, C = 68cc5e3a, D= f7b62afc, E = 46fb9ebb, F= 0cb23a80, G = 97880b26, H= c00a93d5
+# A = 56bae663, B = 52e2b4b6, C = c27e6ad1, D= 68cc5e3a, E = 4fa9af3a, F= 46fb9ebb, G = 0cb23a80, H= 97880b26
+# A = e478c339, B = 56bae663, C = 52e2b4b6, D= c27e6ad1, E = ed1cb96b, F= 4fa9af3a, G = 46fb9ebb, H= 0cb23a80
+# A = d0af4314, B = e478c339, C = 56bae663, D= 52e2b4b6, E = b854d319, F= ed1cb96b, G = 4fa9af3a, H= 46fb9ebb
+# A = b8dcb844, B = d0af4314, C = e478c339, D= 56bae663, E = a583a2cc, F= b854d319, G = ed1cb96b, H= 4fa9af3a
+# A = 68506892, B = b8dcb844, C = d0af4314, D= e478c339, E = 2f1a91ca, F= a583a2cc, G = b854d319, H= ed1cb96b
+# A = a0009484, B = 68506892, C = b8dcb844, D= d0af4314, E = ec77dea3, F= 2f1a91ca, G = a583a2cc, H= b854d319
+# A = fc4caa1b, B = a0009484, C = 68506892, D= b8dcb844, E = 9633fd06, F= ec77dea3, G = 2f1a91ca, H= a583a2cc
+# A = 03fbfc4f, B = fc4caa1b, C = a0009484, D= 68506892, E = 373364ef, F= 9633fd06, G = ec77dea3, H= 2f1a91ca
+# A = fd488aa8, B = 03fbfc4f, C = fc4caa1b, D= a0009484, E = f7d85a68, F= 373364ef, G = 9633fd06, H= ec77dea3
+# A = 3b94a7d4, B = fd488aa8, C = 03fbfc4f, D= fc4caa1b, E = 960d2732, F= f7d85a68, G = 373364ef, H= 9633fd06
+# A = 8c015f1a, B = 3b94a7d4, C = fd488aa8, D= 03fbfc4f, E = e999b4ab, F= 960d2732, G = f7d85a68, H= 373364ef
+# A = 7bf4b768, B = 8c015f1a, C = 3b94a7d4, D= fd488aa8, E = 6447c623, F= e999b4ab, G = 960d2732, H= f7d85a68
+# A = 00b631b6, B = 7bf4b768, C = 8c015f1a, D= 3b94a7d4, E = 4b06b176, F= 6447c623, G = e999b4ab, H= 960d2732
+# A = 37f8cca3, B = 00b631b6, C = 7bf4b768, D= 8c015f1a, E = 957deb5f, F= 4b06b176, G = 6447c623, H= e999b4ab
+# A = 3dae568c, B = 37f8cca3, C = 00b631b6, D= 7bf4b768, E = 49e5ffd3, F= 957deb5f, G = 4b06b176, H= 6447c623
+# A = d8be9a23, B = 3dae568c, C = 37f8cca3, D= 00b631b6, E = 1ca4b4be, F= 49e5ffd3, G = 957deb5f, H= 4b06b176
+# A = 9db4177f, B = d8be9a23, C = 3dae568c, D= 37f8cca3, E = 83517e74, F= 1ca4b4be, G = 49e5ffd3, H= 957deb5f
+# A = 189b6e39, B = 9db4177f, C = d8be9a23, D= 3dae568c, E = 260a0ea4, F= 83517e74, G = 1ca4b4be, H= 49e5ffd3
+# A = 8de80d76, B = 189b6e39, C = 9db4177f, D= d8be9a23, E = d8814a90, F= 260a0ea4, G = 83517e74, H= 1ca4b4be
+# A = 00517057, B = 8de80d76, C = 189b6e39, D= 9db4177f, E = d25c44d1, F= d8814a90, G = 260a0ea4, H= 83517e74
+# A = 0de2bfd5, B = 00517057, C = 8de80d76, D= 189b6e39, E = 9b50683e, F= d25c44d1, G = d8814a90, H= 260a0ea4
+# A = 30317899, B = 0de2bfd5, C = 00517057, D= 8de80d76, E = 03bd14a4, F= 9b50683e, G = d25c44d1, H= d8814a90
+# A = 269692fc, B = 30317899, C = 0de2bfd5, D= 00517057, E = 66e56c30, F= 03bd14a4, G = 9b50683e, H= d25c44d1
+# A = b1a28244, B = 269692fc, C = 30317899, D= 0de2bfd5, E = c931d72d, F= 66e56c30, G = 03bd14a4, H= 9b50683e
+# A = c33d105b, B = b1a28244, C = 269692fc, D= 30317899, E = ec28fe11, F= c931d72d, G = 66e56c30, H= 03bd14a4
+# A = 491cf705, B = c33d105b, C = b1a28244, D= 269692fc, E = 4f47aa50, F= ec28fe11, G = c931d72d, H= 66e56c30
+# in the loop at the disp 3533952958
+# in the loop at the disp 1672307175
+# in the loop at the disp 1156774616
+# in the loop at the disp 4040821787
+# in the loop at the disp  282160466
+# in the loop at the disp 2263212909
+# in the loop at the disp 2701701572
+# in the loop at the disp          x
+# ---------------------
+# COMPARE HASH RESULTS:
+# ---------------------
+# Correct H[0] = 0244238c	Your H[0] = 0244238c
+# Correct H[1] = d2a3d7be	Your H[1] = d2a3d7be
+# Correct H[2] = 63ad61e7	Your H[2] = 63ad61e7
+# Correct H[3] = 44f2fad8	Your H[3] = 44f2fad8
+# Correct H[4] = f0da0c1b	Your H[4] = f0da0c1b
+# Correct H[5] = 10d16d52	Your H[5] = 10d16d52
+# Correct H[6] = 86e5e36d	Your H[6] = 86e5e36d
+# Correct H[7] = a108b1c4	Your H[7] = a108b1c4
+# ***************************
+# 
+# CONGRATULATIONS! All your hash results are correct!
+# 
+# Total number of cycles:         493
+# 
+# 
+# ***************************
+# 
+# ** Note: $stop    : C:/Users/daniel/Downloads/Fall2023_final_project_SHA256_and_Bitcoin/Fall2023_final_project_SHA256_and_Bitcoin/Final_Project/Final_Project/simplified_sha256/tb_simplified_sha256_40w.sv(231)
+#    Time: 9910 ps  Iteration: 2  Instance: /tb_simplified_sha256
+# Break in Module tb_simplified_sha256 at C:/Users/daniel/Downloads/Fall2023_final_project_SHA256_and_Bitcoin/Fall2023_final_project_SHA256_and_Bitcoin/Final_Project/Final_Project/simplified_sha256/tb_simplified_sha256_40w.sv line 231
